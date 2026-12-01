@@ -15,7 +15,7 @@ build:
   repo_url: ""
   repo_visibility: "public"
   tech_stack: unity
-  ai_tool: ""
-  ai_model: ""
+  ai_tool: "Codex CLI"
+  ai_model: "gpt-6.2-astra"
   features: [eye_tracking, hand_tracking]
   teammates: []
