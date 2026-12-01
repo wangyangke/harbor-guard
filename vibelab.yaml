@@ -12,7 +12,7 @@ version:
   name: "0.5.0"
   notes: "码头守卫 0.5.0：八关 97 名敌人，眼动瞄准、裸手捏合射击、精准充能与火力超载，失焦自动暂停。"
 build:
-  repo_url: ""
+  repo_url: "https://github.com/wangyangke/harbor-guard"
   repo_visibility: "public"
   tech_stack: unity
   ai_tool: "Codex CLI"
