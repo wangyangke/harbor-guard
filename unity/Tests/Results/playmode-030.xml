@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="10" result="Passed" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-10-19 17:35:59Z" end-time="2026-10-19 17:36:06Z" duration="6.4770247">
+  <test-suite type="TestSuite" id="1019" name="码头守卫" fullname="码头守卫" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-10-19 17:35:59Z" end-time="2026-10-19 17:36:06Z" duration="6.477025" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1012" name="HarborGuard.PlayModeTests.dll" fullname="/Users/kirk/Desktop/111/pico/demo2/unity/Library/ScriptAssemblies/HarborGuard.PlayModeTests.dll" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-10-19 17:35:59Z" end-time="2026-10-19 17:36:06Z" duration="6.473136" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="13356" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1013" name="HarborGuard" fullname="HarborGuard" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-10-19 17:35:59Z" end-time="2026-10-19 17:36:06Z" duration="6.472490" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1014" name="Tests" fullname="HarborGuard.Tests" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-10-19 17:35:59Z" end-time="2026-10-19 17:36:06Z" duration="6.471995" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1001" name="HarborRuntimeTests" fullname="HarborGuard.Tests.HarborRuntimeTests" classname="HarborGuard.Tests.HarborRuntimeTests" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-10-19 17:35:59Z" end-time="2026-10-19 17:36:06Z" duration="6.471107" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1010" name="CampaignChangesSceneryDuringBreakWithoutMovingThePlayer" fullname="HarborGuard.Tests.HarborRuntimeTests.CampaignChangesSceneryDuringBreakWithoutMovingThePlayer" methodname="CampaignChangesSceneryDuringBreakWithoutMovingThePlayer" classname="HarborGuard.Tests.HarborRuntimeTests" runstate="Runnable" seed="552968511" result="Passed" start-time="2026-10-19 17:35:59Z" end-time="2026-10-19 17:35:59Z" duration="0.085522" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[No Camera Floor Offset GameObject specified for XR Origin, using attached GameObject.
+Camera "Main Camera" does not use a Tracked Pose Driver (Input System), so its transform will not be updated by an XR device.  In order for this to be updated, please add a Tracked Pose Driver (Input System) with bindings for position and rotation of the center eye.
+[HarborGuard] Scenery: 11 shared-material geometry batches, 57154 triangles.
+[HarborGuard] Scenery: 1 shared-material geometry batches, 2000 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 4000 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 4000 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 6000 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 6072 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 8096 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 8096 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 10120 triangles.
+[HarborGuard] Ready: fixed-position PICO XR scene, input release required.
+[HarborGuard] Victory: score=0, shots=0, hits=0
+]]></output>
+            </test-case>
+            <test-case id="1008" name="CreaturesAnimateAndTheirMovingHeadsRemainHittable" fullname="HarborGuard.Tests.HarborRuntimeTests.CreaturesAnimateAndTheirMovingHeadsRemainHittable" methodname="CreaturesAnimateAndTheirMovingHeadsRemainHittable" classname="HarborGuard.Tests.HarborRuntimeTests" runstate="Runnable" seed="949330329" result="Passed" start-time="2026-10-19 17:35:59Z" end-time="2026-10-19 17:35:59Z" duration="0.049682" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[No Camera Floor Offset GameObject specified for XR Origin, using attached GameObject.
+Camera "Main Camera" does not use a Tracked Pose Driver (Input System), so its transform will not be updated by an XR device.  In order for this to be updated, please add a Tracked Pose Driver (Input System) with bindings for position and rotation of the center eye.
+[HarborGuard] Scenery: 11 shared-material geometry batches, 57154 triangles.
+[HarborGuard] Scenery: 1 shared-material geometry batches, 2000 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 4000 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 4000 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 6000 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 6072 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 8096 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 8096 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 10120 triangles.
+[HarborGuard] Ready: fixed-position PICO XR scene, input release required.
+]]></output>
+            </test-case>
+            <test-case id="1002" name="DownloadedCreatureClipsAnimateTheirActualBones" fullname="HarborGuard.Tests.HarborRuntimeTests.DownloadedCreatureClipsAnimateTheirActualBones" methodname="DownloadedCreatureClipsAnimateTheirActualBones" classname="HarborGuard.Tests.HarborRuntimeTests" runstate="Runnable" seed="1008973185" result="Passed" start-time="2026-10-19 17:35:59Z" end-time="2026-10-19 17:35:59Z" duration="0.001842" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1007" name="EveryCoverPositionExposesAnAimablePrecisionTarget" fullname="HarborGuard.Tests.HarborRuntimeTests.EveryCoverPositionExposesAnAimablePrecisionTarget" methodname="EveryCoverPositionExposesAnAimablePrecisionTarget" classname="HarborGuard.Tests.HarborRuntimeTests" runstate="Runnable" seed="690682744" result="Passed" start-time="2026-10-19 17:35:59Z" end-time="2026-10-19 17:35:59Z" duration="0.084423" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[No Camera Floor Offset GameObject specified for XR Origin, using attached GameObject.
+Camera "Main Camera" does not use a Tracked Pose Driver (Input System), so its transform will not be updated by an XR device.  In order for this to be updated, please add a Tracked Pose Driver (Input System) with bindings for position and rotation of the center eye.
+[HarborGuard] Scenery: 11 shared-material geometry batches, 57154 triangles.
+[HarborGuard] Scenery: 1 shared-material geometry batches, 2000 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 4000 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 4000 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 6000 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 6072 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 8096 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 8096 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 10120 triangles.
+[HarborGuard] Ready: fixed-position PICO XR scene, input release required.
+]]></output>
+            </test-case>
+            <test-case id="1003" name="MenuButtonsStayInSpaceWhenTheHeadTurns" fullname="HarborGuard.Tests.HarborRuntimeTests.MenuButtonsStayInSpaceWhenTheHeadTurns" methodname="MenuButtonsStayInSpaceWhenTheHeadTurns" classname="HarborGuard.Tests.HarborRuntimeTests" runstate="Runnable" seed="804746329" result="Passed" start-time="2026-10-19 17:35:59Z" end-time="2026-10-19 17:36:00Z" duration="0.082466" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[No Camera Floor Offset GameObject specified for XR Origin, using attached GameObject.
+Camera "Main Camera" does not use a Tracked Pose Driver (Input System), so its transform will not be updated by an XR device.  In order for this to be updated, please add a Tracked Pose Driver (Input System) with bindings for position and rotation of the center eye.
+[HarborGuard] Scenery: 11 shared-material geometry batches, 57154 triangles.
+[HarborGuard] Scenery: 1 shared-material geometry batches, 2000 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 4000 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 4000 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 6000 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 6072 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 8096 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 8096 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 10120 triangles.
+[HarborGuard] Ready: fixed-position PICO XR scene, input release required.
+]]></output>
+            </test-case>
+            <test-case id="1009" name="MonstersApproachThenAttackRepeatedlyAndNeedMultipleShots" fullname="HarborGuard.Tests.HarborRuntimeTests.MonstersApproachThenAttackRepeatedlyAndNeedMultipleShots" methodname="MonstersApproachThenAttackRepeatedlyAndNeedMultipleShots" classname="HarborGuard.Tests.HarborRuntimeTests" runstate="Runnable" seed="1402702762" result="Passed" start-time="2026-10-19 17:36:00Z" end-time="2026-10-19 17:36:00Z" duration="0.055288" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[No Camera Floor Offset GameObject specified for XR Origin, using attached GameObject.
+Camera "Main Camera" does not use a Tracked Pose Driver (Input System), so its transform will not be updated by an XR device.  In order for this to be updated, please add a Tracked Pose Driver (Input System) with bindings for position and rotation of the center eye.
+[HarborGuard] Scenery: 11 shared-material geometry batches, 57154 triangles.
+[HarborGuard] Scenery: 1 shared-material geometry batches, 2000 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 4000 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 4000 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 6000 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 6072 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 8096 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 8096 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 10120 triangles.
+[HarborGuard] Ready: fixed-position PICO XR scene, input release required.
+]]></output>
+            </test-case>
+            <test-case id="1004" name="PracticeStaysSafeAndCanEnterRankedFromItsResultButton" fullname="HarborGuard.Tests.HarborRuntimeTests.PracticeStaysSafeAndCanEnterRankedFromItsResultButton" methodname="PracticeStaysSafeAndCanEnterRankedFromItsResultButton" classname="HarborGuard.Tests.HarborRuntimeTests" runstate="Runnable" seed="441556719" result="Passed" start-time="2026-10-19 17:36:00Z" end-time="2026-10-19 17:36:02Z" duration="2.035070" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[No Camera Floor Offset GameObject specified for XR Origin, using attached GameObject.
+Camera "Main Camera" does not use a Tracked Pose Driver (Input System), so its transform will not be updated by an XR device.  In order for this to be updated, please add a Tracked Pose Driver (Input System) with bindings for position and rotation of the center eye.
+[HarborGuard] Scenery: 11 shared-material geometry batches, 57154 triangles.
+[HarborGuard] Scenery: 1 shared-material geometry batches, 2000 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 4000 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 4000 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 6000 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 6072 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 8096 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 8096 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 10120 triangles.
+[HarborGuard] Ready: fixed-position PICO XR scene, input release required.
+[HarborGuard] Victory: score=0, shots=0, hits=0
+]]></output>
+            </test-case>
+            <test-case id="1006" name="RapidSinglePressesNearCooldownAreNotDropped" fullname="HarborGuard.Tests.HarborRuntimeTests.RapidSinglePressesNearCooldownAreNotDropped" methodname="RapidSinglePressesNearCooldownAreNotDropped" classname="HarborGuard.Tests.HarborRuntimeTests" runstate="Runnable" seed="486311219" result="Passed" start-time="2026-10-19 17:36:02Z" end-time="2026-10-19 17:36:02Z" duration="0.611072" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[No Camera Floor Offset GameObject specified for XR Origin, using attached GameObject.
+Camera "Main Camera" does not use a Tracked Pose Driver (Input System), so its transform will not be updated by an XR device.  In order for this to be updated, please add a Tracked Pose Driver (Input System) with bindings for position and rotation of the center eye.
+[HarborGuard] Scenery: 11 shared-material geometry batches, 57154 triangles.
+[HarborGuard] Scenery: 1 shared-material geometry batches, 2000 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 4000 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 4000 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 6000 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 6072 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 8096 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 8096 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 10120 triangles.
+[HarborGuard] Ready: fixed-position PICO XR scene, input release required.
+]]></output>
+            </test-case>
+            <test-case id="1011" name="RestartDuringFirstWaveStillSpawnsAndFocusReturnDoesNotResume" fullname="HarborGuard.Tests.HarborRuntimeTests.RestartDuringFirstWaveStillSpawnsAndFocusReturnDoesNotResume" methodname="RestartDuringFirstWaveStillSpawnsAndFocusReturnDoesNotResume" classname="HarborGuard.Tests.HarborRuntimeTests" runstate="Runnable" seed="1805890853" result="Passed" start-time="2026-10-19 17:36:02Z" end-time="2026-10-19 17:36:05Z" duration="2.472368" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[No Camera Floor Offset GameObject specified for XR Origin, using attached GameObject.
+Camera "Main Camera" does not use a Tracked Pose Driver (Input System), so its transform will not be updated by an XR device.  In order for this to be updated, please add a Tracked Pose Driver (Input System) with bindings for position and rotation of the center eye.
+[HarborGuard] Scenery: 11 shared-material geometry batches, 57154 triangles.
+[HarborGuard] Scenery: 1 shared-material geometry batches, 2000 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 4000 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 4000 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 6000 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 6072 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 8096 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 8096 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 10120 triangles.
+[HarborGuard] Ready: fixed-position PICO XR scene, input release required.
+]]></output>
+            </test-case>
+            <test-case id="1005" name="StartButtonAcceptsAimClickAndHeldInputCannotLeakIntoShooting" fullname="HarborGuard.Tests.HarborRuntimeTests.StartButtonAcceptsAimClickAndHeldInputCannotLeakIntoShooting" methodname="StartButtonAcceptsAimClickAndHeldInputCannotLeakIntoShooting" classname="HarborGuard.Tests.HarborRuntimeTests" runstate="Runnable" seed="1176566242" result="Passed" start-time="2026-10-19 17:36:05Z" end-time="2026-10-19 17:36:06Z" duration="0.985735" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[No Camera Floor Offset GameObject specified for XR Origin, using attached GameObject.
+Camera "Main Camera" does not use a Tracked Pose Driver (Input System), so its transform will not be updated by an XR device.  In order for this to be updated, please add a Tracked Pose Driver (Input System) with bindings for position and rotation of the center eye.
+[HarborGuard] Scenery: 11 shared-material geometry batches, 57154 triangles.
+[HarborGuard] Scenery: 1 shared-material geometry batches, 2000 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 4000 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 4000 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 6000 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 6072 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 8096 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 8096 triangles.
+[HarborGuard] Scenery: 3 shared-material geometry batches, 10120 triangles.
+[HarborGuard] Ready: fixed-position PICO XR scene, input release required.
+Saving results to: /Users/kirk/Library/Application Support/Spatial Studio/码头守卫/TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

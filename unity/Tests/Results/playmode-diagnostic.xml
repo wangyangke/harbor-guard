@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Failed(Child)" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-10-19 16:58:43Z" end-time="2026-10-19 16:58:43Z" duration="0.0922458">
+  <test-suite type="TestSuite" id="1019" name="码头守卫" fullname="码头守卫" runstate="Runnable" testcasecount="10" result="Failed" site="Child" start-time="2026-10-19 16:58:43Z" end-time="2026-10-19 16:58:43Z" duration="0.092246" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1012" name="HarborGuard.PlayModeTests.dll" fullname="/Users/kirk/Desktop/111/pico/demo2/unity/Library/ScriptAssemblies/HarborGuard.PlayModeTests.dll" runstate="Runnable" testcasecount="10" result="Failed" site="Child" start-time="2026-10-19 16:58:43Z" end-time="2026-10-19 16:58:43Z" duration="0.087931" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="61493" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1013" name="HarborGuard" fullname="HarborGuard" runstate="Runnable" testcasecount="10" result="Failed" site="Child" start-time="2026-10-19 16:58:43Z" end-time="2026-10-19 16:58:43Z" duration="0.087258" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1014" name="Tests" fullname="HarborGuard.Tests" runstate="Runnable" testcasecount="10" result="Failed" site="Child" start-time="2026-10-19 16:58:43Z" end-time="2026-10-19 16:58:43Z" duration="0.086758" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestFixture" id="1001" name="HarborRuntimeTests" fullname="HarborGuard.Tests.HarborRuntimeTests" classname="HarborGuard.Tests.HarborRuntimeTests" runstate="Runnable" testcasecount="10" result="Failed" site="Child" start-time="2026-10-19 16:58:43Z" end-time="2026-10-19 16:58:43Z" duration="0.085908" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-case id="1008" name="CreaturesAnimateAndTheirMovingHeadsRemainHittable" fullname="HarborGuard.Tests.HarborRuntimeTests.CreaturesAnimateAndTheirMovingHeadsRemainHittable" methodname="CreaturesAnimateAndTheirMovingHeadsRemainHittable" classname="HarborGuard.Tests.HarborRuntimeTests" runstate="Runnable" seed="781992304" result="Failed" start-time="2026-10-19 16:58:43Z" end-time="2026-10-19 16:58:43Z" duration="0.079936" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  Moving target is blocked by: 开始战斗
+  Expected: not null
+  But was:  null
+]]></message>
+                <stack-trace><![CDATA[at HarborGuard.Tests.HarborRuntimeTests+<CreaturesAnimateAndTheirMovingHeadsRemainHittable>d__6.MoveNext () [0x00156] in /Users/kirk/Desktop/111/pico/demo2/unity/Assets/HarborGuard/Tests/PlayMode/HarborRuntimeTests.cs:201
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in ./Library/PackageCache/com.unity.test-framework@bd7f943e9647/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:44
+]]></stack-trace>
+              </failure>
+              <output><![CDATA[No Camera Floor Offset GameObject specified for XR Origin, using attached GameObject.
+Camera "Main Camera" does not use a Tracked Pose Driver (Input System), so its transform will not be updated by an XR device.  In order for this to be updated, please add a Tracked Pose Driver (Input System) with bindings for position and rotation of the center eye.
+[HarborGuard] Scenery: 10 shared-material geometry batches, 57242 triangles.
+[HarborGuard] Scenery: 1 shared-material geometry batches, 2000 triangles.
+[HarborGuard] Scenery: 1 shared-material geometry batches, 4000 triangles.
+[HarborGuard] Scenery: 1 shared-material geometry batches, 4000 triangles.
+[HarborGuard] Scenery: 1 shared-material geometry batches, 6000 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 6072 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 8096 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 8096 triangles.
+[HarborGuard] Scenery: 2 shared-material geometry batches, 10120 triangles.
+[HarborGuard] Ready: fixed-position PICO XR scene, input release required.
+Saving results to: /Users/kirk/Library/Application Support/Spatial Studio/码头守卫/TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,0 +1,1 @@
+{"name":"HarborGuard.Tests","rootNamespace":"HarborGuard.Tests","references":["HarborGuard.Core","HarborGuard.Runtime"],"includePlatforms":["Editor"],"optionalUnityReferences":["TestAssemblies"]}

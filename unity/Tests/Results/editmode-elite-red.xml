@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="42" result="Failed(Child)" total="42" passed="39" failed="3" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.048885">
+  <test-suite type="TestSuite" id="1000" name="码头守卫" fullname="码头守卫" runstate="Runnable" testcasecount="42" result="Failed" site="Child" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.048885" total="42" passed="39" failed="3" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1054" name="HarborGuard.Tests.dll" fullname="/Users/kirk/Desktop/111/pico/demo2/unity/Library/ScriptAssemblies/HarborGuard.Tests.dll" runstate="Runnable" testcasecount="42" result="Failed" site="Child" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.045038" total="42" passed="39" failed="3" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="97727" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1055" name="HarborGuard" fullname="HarborGuard" runstate="Runnable" testcasecount="42" result="Failed" site="Child" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.044165" total="42" passed="39" failed="3" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1056" name="Tests" fullname="HarborGuard.Tests" runstate="Runnable" testcasecount="42" result="Failed" site="Child" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.043650" total="42" passed="39" failed="3" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestFixture" id="1002" name="BossStageTests" fullname="HarborGuard.Tests.BossStageTests" classname="HarborGuard.Tests.BossStageTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.012973" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1006" name="BossSwayStaysCenteredAndIsVisible" fullname="HarborGuard.Tests.BossStageTests.BossSwayStaysCenteredAndIsVisible" methodname="BossSwayStaysCenteredAndIsVisible" classname="HarborGuard.Tests.BossStageTests" runstate="Runnable" seed="275588372" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.006406" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1003" name="OnlyTheLastEnemyOfTheFinalStageIsTheBoss" fullname="HarborGuard.Tests.BossStageTests.OnlyTheLastEnemyOfTheFinalStageIsTheBoss" methodname="OnlyTheLastEnemyOfTheFinalStageIsTheBoss" classname="HarborGuard.Tests.BossStageTests" runstate="Runnable" seed="1009040162" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000379" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1005" name="WraithDriftStaysInsideTheLane" fullname="HarborGuard.Tests.BossStageTests.WraithDriftStaysInsideTheLane" methodname="WraithDriftStaysInsideTheLane" classname="HarborGuard.Tests.BossStageTests" runstate="Runnable" seed="989903775" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000315" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1004" name="WraithsJoinOnlyTheLargestLateWaves" fullname="HarborGuard.Tests.BossStageTests.WraithsJoinOnlyTheLargestLateWaves" methodname="WraithsJoinOnlyTheLargestLateWaves" classname="HarborGuard.Tests.BossStageTests" runstate="Runnable" seed="1381954013" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000384" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1007" name="CampaignTests" fullname="HarborGuard.Tests.CampaignTests" classname="HarborGuard.Tests.CampaignTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.005095" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1008" name="DifficultyIncreasesAndArmorStartsAfterIntro" fullname="HarborGuard.Tests.CampaignTests.DifficultyIncreasesAndArmorStartsAfterIntro" methodname="DifficultyIncreasesAndArmorStartsAfterIntro" classname="HarborGuard.Tests.CampaignTests" runstate="Runnable" seed="1444596666" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.002768" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1009" name="RecoveryOccursOnlyOnceAndRefillWaitsForNextStage" fullname="HarborGuard.Tests.CampaignTests.RecoveryOccursOnlyOnceAndRefillWaitsForNextStage" methodname="RecoveryOccursOnlyOnceAndRefillWaitsForNextStage" classname="HarborGuard.Tests.CampaignTests" runstate="Runnable" seed="101238835" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000907" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1010" name="CombatSessionTests" fullname="HarborGuard.Tests.CombatSessionTests" classname="HarborGuard.Tests.CombatSessionTests" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.003167" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1018" name="BreakRemainsPausedAndRequiresAnExplicitResume" fullname="HarborGuard.Tests.CombatSessionTests.BreakRemainsPausedAndRequiresAnExplicitResume" methodname="BreakRemainsPausedAndRequiresAnExplicitResume" classname="HarborGuard.Tests.CombatSessionTests" runstate="Runnable" seed="1188268573" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000157" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1017" name="DefeatStopsTheRoundAndRestartRestoresIt" fullname="HarborGuard.Tests.CombatSessionTests.DefeatStopsTheRoundAndRestartRestoresIt" methodname="DefeatStopsTheRoundAndRestartRestoresIt" classname="HarborGuard.Tests.CombatSessionTests" runstate="Runnable" seed="1513980213" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000136" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1011" name="EarlySinglePressFiresOnceAfterCooldownButNeverAcrossTrackingOrPause" fullname="HarborGuard.Tests.CombatSessionTests.EarlySinglePressFiresOnceAfterCooldownButNeverAcrossTrackingOrPause" methodname="EarlySinglePressFiresOnceAfterCooldownButNeverAcrossTrackingOrPause" classname="HarborGuard.Tests.CombatSessionTests" runstate="Runnable" seed="276378596" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000307" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1015" name="EightStagesFinishOnceAndRejectRepeatedEnemyResults" fullname="HarborGuard.Tests.CombatSessionTests.EightStagesFinishOnceAndRejectRepeatedEnemyResults" methodname="EightStagesFinishOnceAndRejectRepeatedEnemyResults" classname="HarborGuard.Tests.CombatSessionTests" runstate="Runnable" seed="438634522" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000100" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1019" name="InputLossAndMenuActionRequireReleaseBeforeFiring" fullname="HarborGuard.Tests.CombatSessionTests.InputLossAndMenuActionRequireReleaseBeforeFiring" methodname="InputLossAndMenuActionRequireReleaseBeforeFiring" classname="HarborGuard.Tests.CombatSessionTests" runstate="Runnable" seed="37806990" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000109" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1020" name="InvalidDeltaAndInvalidEnemyIdsDoNotCorruptState" fullname="HarborGuard.Tests.CombatSessionTests.InvalidDeltaAndInvalidEnemyIdsDoNotCorruptState" methodname="InvalidDeltaAndInvalidEnemyIdsDoNotCorruptState" classname="HarborGuard.Tests.CombatSessionTests" runstate="Runnable" seed="1781297914" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000287" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1021" name="MissBreaksComboButPreservesBestAndAccuracy" fullname="HarborGuard.Tests.CombatSessionTests.MissBreaksComboButPreservesBestAndAccuracy" methodname="MissBreaksComboButPreservesBestAndAccuracy" classname="HarborGuard.Tests.CombatSessionTests" runstate="Runnable" seed="87417614" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000078" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1023" name="MissionRatingRewardsVictoryDefenceAndAccuracySeparately" fullname="HarborGuard.Tests.CombatSessionTests.MissionRatingRewardsVictoryDefenceAndAccuracySeparately" methodname="MissionRatingRewardsVictoryDefenceAndAccuracySeparately" classname="HarborGuard.Tests.CombatSessionTests" runstate="Runnable" seed="1351912997" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000088" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1012" name="NearAttacksRepeatWithoutResolvingMonstersAndRejectStaleOrPausedTickets" fullname="HarborGuard.Tests.CombatSessionTests.NearAttacksRepeatWithoutResolvingMonstersAndRejectStaleOrPausedTickets" methodname="NearAttacksRepeatWithoutResolvingMonstersAndRejectStaleOrPausedTickets" classname="HarborGuard.Tests.CombatSessionTests" runstate="Runnable" seed="814148807" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000132" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1016" name="OldWaveAndOldRoundCallbacksCannotChangeNewRound" fullname="HarborGuard.Tests.CombatSessionTests.OldWaveAndOldRoundCallbacksCannotChangeNewRound" methodname="OldWaveAndOldRoundCallbacksCannotChangeNewRound" classname="HarborGuard.Tests.CombatSessionTests" runstate="Runnable" seed="2056256691" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000090" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1014" name="ReloadAndCooldownFreezeDuringPause" fullname="HarborGuard.Tests.CombatSessionTests.ReloadAndCooldownFreezeDuringPause" methodname="ReloadAndCooldownFreezeDuringPause" classname="HarborGuard.Tests.CombatSessionTests" runstate="Runnable" seed="672612974" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000085" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1013" name="ShotConsumesAmmoOnceAndCooldownBlocksBurst" fullname="HarborGuard.Tests.CombatSessionTests.ShotConsumesAmmoOnceAndCooldownBlocksBurst" methodname="ShotConsumesAmmoOnceAndCooldownBlocksBurst" classname="HarborGuard.Tests.CombatSessionTests" runstate="Runnable" seed="1859090981" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000071" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1022" name="ThreePrecisionHitsRechargeOneRoundAndFourHitsEnableOverdrive" fullname="HarborGuard.Tests.CombatSessionTests.ThreePrecisionHitsRechargeOneRoundAndFourHitsEnableOverdrive" methodname="ThreePrecisionHitsRechargeOneRoundAndFourHitsEnableOverdrive" classname="HarborGuard.Tests.CombatSessionTests" runstate="Runnable" seed="1786579321" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000141" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1024" name="DualPinchTests" fullname="HarborGuard.Tests.DualPinchTests" classname="HarborGuard.Tests.DualPinchTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.001682" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1025" name="FirstLeftPinchWorksWhileRightHandIsAlsoOpen" fullname="HarborGuard.Tests.DualPinchTests.FirstLeftPinchWorksWhileRightHandIsAlsoOpen" methodname="FirstLeftPinchWorksWhileRightHandIsAlsoOpen" classname="HarborGuard.Tests.DualPinchTests" runstate="Runnable" seed="386714753" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000244" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1026" name="TrackingLossAndMenuBlockRequireFreshReleaseOnBothHands" fullname="HarborGuard.Tests.DualPinchTests.TrackingLossAndMenuBlockRequireFreshReleaseOnBothHands" methodname="TrackingLossAndMenuBlockRequireFreshReleaseOnBothHands" classname="HarborGuard.Tests.DualPinchTests" runstate="Runnable" seed="720510823" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000094" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1027" name="EliteStageTests" fullname="HarborGuard.Tests.EliteStageTests" classname="HarborGuard.Tests.EliteStageTests" runstate="Runnable" testcasecount="4" result="Failed" site="Child" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.003231" total="4" passed="1" failed="3" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-case id="1029" name="ElitesAreStageSpecificAndDoNotStandInForArmouredMobs" fullname="HarborGuard.Tests.EliteStageTests.ElitesAreStageSpecificAndDoNotStandInForArmouredMobs" methodname="ElitesAreStageSpecificAndDoNotStandInForArmouredMobs" classname="HarborGuard.Tests.EliteStageTests" runstate="Runnable" seed="278328330" result="Failed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000863" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  Stage 7 belongs to the scrap colossus.
+  Expected: 1
+  But was:  0
+]]></message>
+                <stack-trace><![CDATA[at HarborGuard.Tests.EliteStageTests.ElitesAreStageSpecificAndDoNotStandInForArmouredMobs () [0x000b6] in /Users/kirk/Desktop/111/pico/demo2/unity/Assets/HarborGuard/Tests/EditMode/EliteStageTests.cs:41
+]]></stack-trace>
+              </failure>
+            </test-case>
+            <test-case id="1030" name="ElitesArriveMidWaveSoThePlayerMeetsThemAfterWarmingUp" fullname="HarborGuard.Tests.EliteStageTests.ElitesArriveMidWaveSoThePlayerMeetsThemAfterWarmingUp" methodname="ElitesArriveMidWaveSoThePlayerMeetsThemAfterWarmingUp" classname="HarborGuard.Tests.EliteStageTests" runstate="Runnable" seed="1691215826" result="Failed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000479" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  The elite must not open stage 7.
+  Expected: greater than 0
+  But was:  -1
+]]></message>
+                <stack-trace><![CDATA[at HarborGuard.Tests.EliteStageTests.ElitesArriveMidWaveSoThePlayerMeetsThemAfterWarmingUp () [0x00048] in /Users/kirk/Desktop/111/pico/demo2/unity/Assets/HarborGuard/Tests/EditMode/EliteStageTests.cs:52
+]]></stack-trace>
+              </failure>
+            </test-case>
+            <test-case id="1031" name="ElitesDoNotDriftOutsideTheirLane" fullname="HarborGuard.Tests.EliteStageTests.ElitesDoNotDriftOutsideTheirLane" methodname="ElitesDoNotDriftOutsideTheirLane" classname="HarborGuard.Tests.EliteStageTests" runstate="Runnable" seed="1114966020" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000819" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1028" name="OnlyTheFinalTwoStagesFieldAnElite" fullname="HarborGuard.Tests.EliteStageTests.OnlyTheFinalTwoStagesFieldAnElite" methodname="OnlyTheFinalTwoStagesFieldAnElite" classname="HarborGuard.Tests.EliteStageTests" runstate="Runnable" seed="1802656150" result="Failed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000163" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  Stage 7 must field exactly one elite.
+  Expected: 1
+  But was:  0
+]]></message>
+                <stack-trace><![CDATA[at HarborGuard.Tests.EliteStageTests.OnlyTheFinalTwoStagesFieldAnElite () [0x00061] in /Users/kirk/Desktop/111/pico/demo2/unity/Assets/HarborGuard/Tests/EditMode/EliteStageTests.cs:18
+]]></stack-trace>
+              </failure>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1032" name="MedalAwardTests" fullname="HarborGuard.Tests.MedalAwardTests" classname="HarborGuard.Tests.MedalAwardTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.001146" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1033" name="AceRunGradesGold" fullname="HarborGuard.Tests.MedalAwardTests.AceRunGradesGold" methodname="AceRunGradesGold" classname="HarborGuard.Tests.MedalAwardTests" runstate="Runnable" seed="1226520970" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000112" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1036" name="GlowRisesWithEveryStar" fullname="HarborGuard.Tests.MedalAwardTests.GlowRisesWithEveryStar" methodname="GlowRisesWithEveryStar" classname="HarborGuard.Tests.MedalAwardTests" runstate="Runnable" seed="150164393" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000043" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1035" name="NoStarsMeansNoMedal" fullname="HarborGuard.Tests.MedalAwardTests.NoStarsMeansNoMedal" methodname="NoStarsMeansNoMedal" classname="HarborGuard.Tests.MedalAwardTests" runstate="Runnable" seed="806629911" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000050" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1034" name="SolidRunGradesSilverAndBareClearGradesBronze" fullname="HarborGuard.Tests.MedalAwardTests.SolidRunGradesSilverAndBareClearGradesBronze" methodname="SolidRunGradesSilverAndBareClearGradesBronze" classname="HarborGuard.Tests.MedalAwardTests" runstate="Runnable" seed="2095679575" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000072" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1037" name="MonsterCatalogTests" fullname="HarborGuard.Tests.MonsterCatalogTests" classname="HarborGuard.Tests.MonsterCatalogTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.008597" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1038" name="CatalogCarriesEveryGeneratedWaveMob" fullname="HarborGuard.Tests.MonsterCatalogTests.CatalogCarriesEveryGeneratedWaveMob" methodname="CatalogCarriesEveryGeneratedWaveMob" classname="HarborGuard.Tests.MonsterCatalogTests" runstate="Runnable" seed="507098432" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.007632" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1039" name="MobsKeepTheirSilhouetteOrdering" fullname="HarborGuard.Tests.MonsterCatalogTests.MobsKeepTheirSilhouetteOrdering" methodname="MobsKeepTheirSilhouetteOrdering" classname="HarborGuard.Tests.MonsterCatalogTests" runstate="Runnable" seed="147990372" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000133" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1040" name="MobsShipWithoutColliders" fullname="HarborGuard.Tests.MonsterCatalogTests.MobsShipWithoutColliders" methodname="MobsShipWithoutColliders" classname="HarborGuard.Tests.MonsterCatalogTests" runstate="Runnable" seed="1760574143" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000165" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1041" name="MonsterMotionTests" fullname="HarborGuard.Tests.MonsterMotionTests" classname="HarborGuard.Tests.MonsterMotionTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.004383" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1042" name="AllCreaturesMoveWithinSafeFiringLanesAndPracticeStaysStill" fullname="HarborGuard.Tests.MonsterMotionTests.AllCreaturesMoveWithinSafeFiringLanesAndPracticeStaysStill" methodname="AllCreaturesMoveWithinSafeFiringLanesAndPracticeStaysStill" classname="HarborGuard.Tests.MonsterMotionTests" runstate="Runnable" seed="1735248424" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.003662" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1043" name="PinchGestureTests" fullname="HarborGuard.Tests.PinchGestureTests" classname="HarborGuard.Tests.PinchGestureTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.001416" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1045" name="ClosingOnEntryCannotStartUntilAnExplicitOpen" fullname="HarborGuard.Tests.PinchGestureTests.ClosingOnEntryCannotStartUntilAnExplicitOpen" methodname="ClosingOnEntryCannotStartUntilAnExplicitOpen" classname="HarborGuard.Tests.PinchGestureTests" runstate="Runnable" seed="464301997" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000108" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1048" name="InvalidPinchValuesNeverProduceShots" fullname="HarborGuard.Tests.PinchGestureTests.InvalidPinchValuesNeverProduceShots" methodname="InvalidPinchValuesNeverProduceShots" classname="HarborGuard.Tests.PinchGestureTests" runstate="Runnable" seed="1700686777" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000053" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1047" name="LostGazeOrChangedHandRequiresReleaseBeforeFiring" fullname="HarborGuard.Tests.PinchGestureTests.LostGazeOrChangedHandRequiresReleaseBeforeFiring" methodname="LostGazeOrChangedHandRequiresReleaseBeforeFiring" classname="HarborGuard.Tests.PinchGestureTests" runstate="Runnable" seed="1566981791" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000065" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1046" name="PinchThresholdJitterDoesNotRepeatAButtonClick" fullname="HarborGuard.Tests.PinchGestureTests.PinchThresholdJitterDoesNotRepeatAButtonClick" methodname="PinchThresholdJitterDoesNotRepeatAButtonClick" classname="HarborGuard.Tests.PinchGestureTests" runstate="Runnable" seed="89866703" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000080" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1044" name="TrackedOpenHandCanReleaseBeforePinchReadyButLostTrackingCannot" fullname="HarborGuard.Tests.PinchGestureTests.TrackedOpenHandCanReleaseBeforePinchReadyButLostTrackingCannot" methodname="TrackedOpenHandCanReleaseBeforePinchReadyButLostTrackingCannot" classname="HarborGuard.Tests.PinchGestureTests" runstate="Runnable" seed="1244210110" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000077" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1049" name="PracticeTests" fullname="HarborGuard.Tests.PracticeTests" classname="HarborGuard.Tests.PracticeTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000958" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1053" name="EachPinchFiresExactlyOnceRegardlessOfHoldDuration" fullname="HarborGuard.Tests.PracticeTests.EachPinchFiresExactlyOnceRegardlessOfHoldDuration" methodname="EachPinchFiresExactlyOnceRegardlessOfHoldDuration" classname="HarborGuard.Tests.PracticeTests" runstate="Runnable" seed="1966771609" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000083" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1051" name="PracticeCannotBeFailedByAnEnemyTimeoutCallback" fullname="HarborGuard.Tests.PracticeTests.PracticeCannotBeFailedByAnEnemyTimeoutCallback" methodname="PracticeCannotBeFailedByAnEnemyTimeoutCallback" classname="HarborGuard.Tests.PracticeTests" runstate="Runnable" seed="1841342954" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000090" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1050" name="PracticeFinishesAfterThreeKillsWithoutChangingRankedScore" fullname="HarborGuard.Tests.PracticeTests.PracticeFinishesAfterThreeKillsWithoutChangingRankedScore" methodname="PracticeFinishesAfterThreeKillsWithoutChangingRankedScore" classname="HarborGuard.Tests.PracticeTests" runstate="Runnable" seed="1740484371" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000092" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1052" name="StartingRankedAfterPracticeResetsRulesAndRejectsPracticeCallbacks" fullname="HarborGuard.Tests.PracticeTests.StartingRankedAfterPracticeResetsRulesAndRejectsPracticeCallbacks" methodname="StartingRankedAfterPracticeResetsRulesAndRejectsPracticeCallbacks" classname="HarborGuard.Tests.PracticeTests" runstate="Runnable" seed="78286602" result="Passed" start-time="2026-11-15 13:12:32Z" end-time="2026-11-15 13:12:32Z" duration="0.000063" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: /Users/kirk/Library/Application Support/Spatial Studio/码头守卫/TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

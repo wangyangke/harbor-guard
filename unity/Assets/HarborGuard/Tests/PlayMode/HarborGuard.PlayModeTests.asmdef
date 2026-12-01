@@ -1,0 +1,12 @@
+{
+  "name": "HarborGuard.PlayModeTests",
+  "rootNamespace": "HarborGuard.Tests",
+  "references": [
+    "HarborGuard.Core",
+    "HarborGuard.Runtime",
+    "Unity.InputSystem"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

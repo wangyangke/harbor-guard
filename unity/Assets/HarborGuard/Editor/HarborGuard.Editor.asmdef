@@ -1,0 +1,15 @@
+{
+  "name": "HarborGuard.Editor",
+  "rootNamespace": "HarborGuard.Editor",
+  "references": [
+    "HarborGuard.Runtime",
+    "HarborGuard.Core",
+    "Unity.InputSystem",
+    "ByteDance.PICO.XR",
+    "Unity.XR.Management",
+    "Unity.XR.Management.Editor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}

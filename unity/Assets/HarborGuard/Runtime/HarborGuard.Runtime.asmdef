@@ -1,0 +1,13 @@
+{
+  "name": "HarborGuard.Runtime",
+  "rootNamespace": "HarborGuard",
+  "references": [
+    "HarborGuard.Core",
+    "Unity.InputSystem",
+    "UnityEngine.UI",
+    "Unity.RenderPipelines.Core.Runtime",
+    "Unity.RenderPipelines.Universal.Runtime",
+    "ByteDance.PICO.XR",
+    "Unity.XR.CoreUtils"
+  ]
+}

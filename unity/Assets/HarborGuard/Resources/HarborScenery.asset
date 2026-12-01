@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35c338731123045809e4126084973a0b, type: 3}
+  m_Name: HarborScenery
+  m_EditorClassIdentifier: HarborGuard.Runtime::HarborGuard.HarborScenery
+  Models:
+  - Id: industrial/building-a
+    Prefab: {fileID: 1679250930913940008, guid: fe4ce2dd2991b4135ab6053c5443f187, type: 3}
+    Size: {x: 1, y: 0.7055134, z: 0.59608686}
+  - Id: industrial/building-c
+    Prefab: {fileID: 3621537033555556178, guid: 9aa9a217ed1cb4b9eac6c6b9b34b9f6b, type: 3}
+    Size: {x: 0.88990337, y: 0.59297323, z: 1}
+  - Id: industrial/building-h
+    Prefab: {fileID: 8605993467565262093, guid: ee7c1da1212e3424cae3ff01f6433d11, type: 3}
+    Size: {x: 1, y: 0.5549873, z: 0.99112844}
+  - Id: industrial/building-l
+    Prefab: {fileID: 5497924381436003070, guid: 7ceb45e0be46341c7b14bc70a5b306f1, type: 3}
+    Size: {x: 1, y: 0.9238871, z: 0.8974904}
+  - Id: industrial/building-n
+    Prefab: {fileID: 7006366829614454175, guid: ec370ed671e8e44f2bf81140b81cbfc0, type: 3}
+    Size: {x: 0.51278186, y: 1, z: 0.7455806}
+  - Id: industrial/building-o
+    Prefab: {fileID: 4157514722695767684, guid: 1956a33bae73e4f5ca1c84ea76894a11, type: 3}
+    Size: {x: 0.712571, y: 0.7403226, z: 1}
+  - Id: industrial/building-t
+    Prefab: {fileID: 3388267722128635269, guid: f64b7882cbb7b46e3a4cdf1eefa3aa3a, type: 3}
+    Size: {x: 1, y: 0.5892646, z: 0.80732965}
+  - Id: industrial/detail-tank-large
+    Prefab: {fileID: 8457239321604521936, guid: 7a9504e3cebec4d489e11eda07f28d27, type: 3}
+    Size: {x: 0.91507, y: 0.58335155, z: 1}
+  - Id: industrial/shipping-container-a
+    Prefab: {fileID: 2964201034400834158, guid: 598bf1cd24ec04ca3862531b6d368de5, type: 3}
+    Size: {x: 0.45295417, y: 0.42314613, z: 1}
+  - Id: industrial/shipping-container-b
+    Prefab: {fileID: 5061076993379247150, guid: 02f9cc342a85d44c3be5abd06010faaf, type: 3}
+    Size: {x: 0.4529543, y: 0.42314613, z: 1}
+  - Id: industrial/shipping-container-c
+    Prefab: {fileID: 4815690481426290172, guid: 6677f16eb22dc4428afdb40c00605292, type: 3}
+    Size: {x: 0.4529543, y: 0.42314613, z: 1}
+  - Id: industrial/water-tower
+    Prefab: {fileID: 7150954172544818695, guid: 62b93bfb693e344ea99617963a4be1f6, type: 3}
+    Size: {x: 0.39792207, y: 1, z: 0.38838923}
+  - Id: watercraft/boat-tug-a
+    Prefab: {fileID: 2419019997645451511, guid: 78ae6ca67ffc3443c88a65b626d9f574, type: 3}
+    Size: {x: 0.5144092, y: 0.6446686, z: 1}
+  - Id: watercraft/buoy
+    Prefab: {fileID: 1100418818516908433, guid: 4c89579c7ffea45dbace4ac15808a831, type: 3}
+    Size: {x: 0.50333494, y: 1, z: 0.50333494}
+  - Id: watercraft/cargo-pile-a
+    Prefab: {fileID: 353480859298016882, guid: d46b75cac302f4b4a8058675186a1830, type: 3}
+    Size: {x: 0.9228269, y: 0.43598536, z: 1}
+  - Id: watercraft/ship-cargo-a
+    Prefab: {fileID: 1619250395452704592, guid: b7aaa5797e41a46e49927db39ee23b5c, type: 3}
+    Size: {x: 0.37134382, y: 0.3204478, z: 1}
+  - Id: blaster/blaster-b
+    Prefab: {fileID: 6899494782582896910, guid: 2c82bb48d4e1a43968b420a0782ca491, type: 3}
+    Size: {x: 0.36895978, y: 0.7390664, z: 1}
+  - Id: blaster/crate-medium
+    Prefab: {fileID: 596911208292249672, guid: 741dffc484e2d479c955cfbfd0a80a32, type: 3}
+    Size: {x: 0.5495079, y: 0.37, z: 1}
+  - Id: blaster/crate-small
+    Prefab: {fileID: 2528015968406524359, guid: 7287d26ddbd394941ba597038d6c1e00, type: 3}
+    Size: {x: 0.6868849, y: 0.4625, z: 1}

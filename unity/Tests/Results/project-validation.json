@@ -1,0 +1,51 @@
+{
+    "registeredRules": 57,
+    "errors": 0,
+    "issues": [
+        {
+            "category": "XR Plug-in Management",
+            "message": "Run In Background must be enabled or Input System Background Behavior changed to avoid head-locked rendering of the main camera when focus is lost, such as when the universal menu/system shell is opened.",
+            "error": false
+        },
+        {
+            "category": "PICO Recommend",
+            "message": "Set 'Target API Level' to automatic.",
+            "error": false
+        },
+        {
+            "category": "PICO Recommend",
+            "message": "Set 'Install Location' to automatic.",
+            "error": false
+        },
+        {
+            "category": "PICO Recommend",
+            "message": "Using recommended 'Pixel Light Count'.",
+            "error": false
+        },
+        {
+            "category": "PICO Recommend",
+            "message": "Using recommended 'Anisotropic Texture'.",
+            "error": false
+        },
+        {
+            "category": "PICO Recommend",
+            "message": "When using URP, set disable SSAO.",
+            "error": false
+        },
+        {
+            "category": "PICO Recommend",
+            "message": "Using recommended 'Run Without Focus'.",
+            "error": false
+        },
+        {
+            "category": "PICO Recommend",
+            "message": "Using MRC.",
+            "error": false
+        },
+        {
+            "category": "PICO Optional",
+            "message": "When enabling ET or ETFR, option 'Eye Tracking Calibration' can be used.",
+            "error": false
+        }
+    ]
+}

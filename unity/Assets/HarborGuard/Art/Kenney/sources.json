@@ -1,0 +1,45 @@
+[
+  {
+    "pack": "industrial",
+    "source": "https://kenney.nl/media/pages/assets/city-kit-industrial/0ec35b139d-1788171848/kenney_city-kit-industrial_2.0.zip",
+    "license": "CC0-1.0",
+    "archiveSha256": "5b381164e5760f3830a2dbee43b972deee38b2a695d091b56e238ab2910c96d2",
+    "models": [
+      "building-a",
+      "building-c",
+      "building-h",
+      "building-l",
+      "building-n",
+      "building-o",
+      "building-t",
+      "shipping-container-a",
+      "shipping-container-b",
+      "shipping-container-c",
+      "detail-tank-large",
+      "water-tower"
+    ]
+  },
+  {
+    "pack": "watercraft",
+    "source": "https://kenney.nl/media/pages/assets/watercraft-kit/a335cfed49-1713519620/kenney_watercraft-pack.zip",
+    "license": "CC0-1.0",
+    "archiveSha256": "cd1470c1cf441c7f46d0944ae6d0d897242365dc97677c5079b3238965d659f3",
+    "models": [
+      "ship-cargo-a",
+      "boat-tug-a",
+      "buoy",
+      "cargo-pile-a"
+    ]
+  },
+  {
+    "pack": "blaster",
+    "source": "https://kenney.nl/media/pages/assets/blaster-kit/261d80a716-1753959510/kenney_blaster-kit_2.1.zip",
+    "license": "CC0-1.0",
+    "archiveSha256": "91e3093e95427d59625e7e2ce2d0399b861600160fd0b4ada7714796b67cea8c",
+    "models": [
+      "blaster-b",
+      "crate-small",
+      "crate-medium"
+    ]
+  }
+]

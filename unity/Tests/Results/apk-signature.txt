@@ -1,0 +1,4 @@
+Signer #1 certificate DN: CN=Harbor Guard Development, O=Local Development, C=CN
+Signer #1 certificate SHA-256 digest: 9875892f56aebc61d274f4eb7bc0ecdcfc5ff17d45c169c3c102f9cc8bb95a6a
+Signer #1 certificate SHA-1 digest: 3921f22269acf7be0642f79b82b3d8098179b8ce
+Signer #1 certificate MD5 digest: ab2c58f9d109e07ec7bb71c693c42306

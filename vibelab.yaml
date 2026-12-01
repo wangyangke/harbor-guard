@@ -1,0 +1,21 @@
+app:
+  name: "码头守卫"
+  slogan: "零号码头防线守卫战，眼动瞄准、裸手捏合射击，抵御九七敌潮"
+  description: "【PICO Space Program 参赛作品】《码头守卫》基于 Unity 6 与 PICO XR，是沉浸式港区塔防射击。玩家站在零号码头青色防线内，以眼动瞄准、裸手捏合射击，通过精准充能与火力超载抵御从货柜通道逼近的怪物。完整港区场景含货柜、栈桥、起重机、仓库、船舶、水面与港灯；八关共 97 名敌人，场景从晨雾推进到落日、暮色与星夜，敌人数量、生命、速度与并发逐步提升。蝙蝠、僵尸、石像鬼使用动画模型，区分身体与头部伤害，配有生命条、近身警示、命中脉冲与击破动画；连击返还弹药，四连击进入火力超载。关卡入场卡、充能条、超载准星与命中特效反馈战斗状态，失焦或休眠自动暂停。"
+  tags: ["动作射击"]
+  category: game
+  icon: vibelab-assets/icon.png
+  landscape: vibelab-assets/landscape.png
+  detail_images: [vibelab-assets/detail-1.png]
+  videos: []
+version:
+  name: "0.5.0"
+  notes: "码头守卫 0.5.0：八关 97 名敌人，眼动瞄准、裸手捏合射击、精准充能与火力超载，失焦自动暂停。"
+build:
+  repo_url: ""
+  repo_visibility: "public"
+  tech_stack: unity
+  ai_tool: ""
+  ai_model: ""
+  features: [eye_tracking, hand_tracking]
+  teammates: []

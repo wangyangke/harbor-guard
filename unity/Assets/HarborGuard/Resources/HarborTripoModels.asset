@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 739464b5b007f435ab15a7fe37a38c78, type: 3}
+  m_Name: HarborTripoModels
+  m_EditorClassIdentifier: HarborGuard.Runtime::HarborGuard.HarborTripoModels
+  Models:
+  - Id: boss_warden
+    HeadPath: Head
+    Prefab: {fileID: 1877568350386393229, guid: 1e385997ab217435f9df291886ac10d2, type: 3}
+    Meters: 4
+    Size: {x: 2.503175, y: 4, z: 1.604299}
+    Triangles: 11137
+  - Id: core_pylon
+    HeadPath: Head
+    Prefab: {fileID: 9107269960213831353, guid: 8217f93e2336b4cc48ace394ea9ff2f6, type: 3}
+    Meters: 1.6
+    Size: {x: 1.2263798, y: 1.3670737, z: 1.6000001}
+    Triangles: 2248
+  - Id: fog_wraith
+    HeadPath: Head
+    Prefab: {fileID: 8846712731126678407, guid: 3ac656970f57d42a3ae4a7dea231f30c, type: 3}
+    Meters: 1.8
+    Size: {x: 1.3990228, y: 1.8, z: 1.2794333}
+    Triangles: 2767
+  - Id: beacon_lighthouse
+    HeadPath: Head
+    Prefab: {fileID: 6744421291789466774, guid: a73f0dc9de802427eac5f9ae0c5bf8f2, type: 3}
+    Meters: 25
+    Size: {x: 17.34432, y: 25, z: 16.966253}
+    Triangles: 2466
+  - Id: harpoon_gun
+    HeadPath: Head
+    Prefab: {fileID: 7594617158493349193, guid: b5008120bd8f04fb9a53913e923bcece, type: 3}
+    Meters: 0.35
+    Size: {x: 0.35, y: 0.30828038, z: 0.27374205}
+    Triangles: 1560
+  - Id: victory_medal
+    HeadPath: Head
+    Prefab: {fileID: 5664020857135907509, guid: db8c3fc74c707433f9d063e808508302, type: 3}
+    Meters: 0.12
+    Size: {x: 0.023507565, y: 0.12, z: 0.09959941}
+    Triangles: 1168
+  - Id: quay_zombie
+    HeadPath: Head
+    Prefab: {fileID: 8415809435607047311, guid: 6a629c3a140ec4ad7bf2f989201403c8, type: 3}
+    Meters: 1.85
+    Size: {x: 1.687323, y: 1.85, z: 1.3818516}
+    Triangles: 6157
+  - Id: dock_bat
+    HeadPath: Head
+    Prefab: {fileID: 5969307271523289170, guid: c117d2e5eced64c9e94841f9b5f42847, type: 3}
+    Meters: 1.15
+    Size: {x: 1.15, y: 1.1106743, z: 0.9421349}
+    Triangles: 2540
+  - Id: quay_gargoyle
+    HeadPath: Head
+    Prefab: {fileID: 8096533172961133388, guid: 93290f9a1a1fa45dfbbfb670c5e7d6ee, type: 3}
+    Meters: 2.1
+    Size: {x: 2.1, y: 2.1, z: 1.7696629}
+    Triangles: 8172
+  - Id: scrap_colossus
+    HeadPath: Head
+    Prefab: {fileID: 8867437600728109127, guid: 81c622517dd0e4d0c8b633f54ba48a20, type: 3}
+    Meters: 2.9
+    Size: {x: 2.455154, y: 2.9, z: 2.1519785}
+    Triangles: 8818
+  - Id: tide_horror
+    HeadPath: Head
+    Prefab: {fileID: 4083745286033864106, guid: 0e0713b5bd0014b03874bed23b9576c7, type: 3}
+    Meters: 2.4
+    Size: {x: 2.4, y: 2.0810945, z: 2.001368}
+    Triangles: 9854

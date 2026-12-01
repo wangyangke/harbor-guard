@@ -1,0 +1,29 @@
+{
+  "models": [
+    {
+      "file": "Bat.fbx",
+      "author": "Quaternius",
+      "source": "https://quaternius.itch.io/lowpoly-animated-monsters",
+      "license": "CC0-1.0",
+      "sha256": "b31b1f94800c4fbd9204c42bd8853d91c0df16e27612ae6c0d6168c6bc64be51",
+      "bytes": 752556
+    },
+    {
+      "file": "Gargoyle.fbx",
+      "author": "Zuendholz; shared by yd",
+      "source": "https://opengameart.org/content/gargoyle",
+      "license": "CC0-1.0",
+      "sha256": "9fa6520c225afedaa09f3647b1b07dc4e700a0c935528ee7dae26f1b05fc5268",
+      "bytes": 885484
+    },
+    {
+      "file": "Zombie.fbx",
+      "author": "Quaternius",
+      "source": "https://poly.pizza/m/VlXjG0N8Eg",
+      "license": "CC0-1.0",
+      "sha256": "c1c0beecb3324cfda92d23eaa2b35a4b30159688f944cda62ada22ac9de348e8",
+      "bytes": 807692
+    }
+  ],
+  "conversion": "Blender 4.5.3 LTS; FBX; Unity URP materials; original sources outside Assets"
+}
